@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FLASH NGO | Forum for Legal, Ambulance, Social &amp; Health Services</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#1a237e", // Deep Navy Blue
+                        "secondary": "#fbc02d", // Gold (Formerly Red)
+                        "accent": "#fbc02d", // Gold
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#1a1c1d",
+                        "on-accent": "#1a1c1d",
+                        "surface": "#f9f9fb",
+                        "on-surface": "#1a1c1d",
+                        "on-surface-variant": "#454652",
+                        "surface-container": "#eeeef0",
+                        "surface-container-low": "#f3f3f5",
+                        "surface-container-high": "#e8e8ea",
+                        "outline": "#767683",
+                        "outline-variant": "#c6c5d4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-shadow {
+            box-shadow: 0px 20px 40px rgba(26, 35, 126, 0.08);
+        }
+
+        .soul-gradient {
+            background: linear-gradient(135deg, #1a237e 0%, #0d1240 100%);
+        }
+
+        .glass-header {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-[#f9f9fb]/90 backdrop-blur-md shadow-sm">
+        <div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-3">
+                <img src="logo.jpg" alt="FLASH Logo" class="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover shadow-sm border-2 border-primary/20" />
+                <div class="text-2xl font-black text-primary font-headline tracking-tight hidden sm:block">FLASH</div>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-primary border-b-2 border-accent pb-1 font-headline font-bold tracking-tight transition-all duration-200 ease-in-out"
+                    href="#mission">Our Mission</a>
+                <a class="text-slate-600 hover:text-primary font-headline font-bold tracking-tight transition-all duration-200 ease-in-out"
+                    href="#impact">Impact Stories</a>
+                <a class="text-slate-600 hover:text-primary font-headline font-bold tracking-tight transition-all duration-200 ease-in-out"
+                    href="#transparency">Transparency</a>
+                <a class="text-slate-600 hover:text-primary font-headline font-bold tracking-tight transition-all duration-200 ease-in-out"
+                    href="#register">Get Involved</a>
+            </div>
+            <button onclick="document.getElementById('contributeModal').classList.remove('hidden')"
+                class="bg-accent text-on-accent px-6 py-2.5 rounded-xl font-bold hover:brightness-95 transition-all duration-300">
+                Contribute Now
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-24 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-5 pointer-events-none"
+            style="background-image: url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M50 0L60 40L100 50L60 60L50 100L40 60L0 50L40 40Z\' fill=\'%231a237e\'/%3E%3C/svg%3E'); background-repeat: repeat; mask-image: linear-gradient(to bottom, black, transparent);">
+        </div>
+        <div class="max-w-7xl mx-auto px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-8">
+                    <div
+                        class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-bold tracking-wider uppercase">
+                        <span class="material-symbols-outlined text-base">verified</span>
+                        Empowering Lives Since 2024
+                    </div>
+                    <h1
+                        class="font-headline text-6xl md:text-8xl font-black text-primary leading-tight tracking-tighter">
+                        Join <span class="text-[#d32f2f]">FLASH</span> for a Cause
+                    </h1>
+                    <p class="text-2xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                        Your Contribution Creates Real Impact in Society. We bridge the gap between crisis and care
+                        through legal, medical, and social support.
+                    </p>
+                    <div class="py-6">
+                        <p
+                            class="font-headline text-3xl md:text-4xl text-accent font-medium italic border-l-4 border-accent pl-6 bg-accent/5 py-2">
+                            "మానవ సేవయే మాధవ సేవ"
+                        </p>
+                        <span class="text-sm font-label uppercase tracking-widest text-outline mt-2 block pl-6">Service
+                            to Humanity is Service to God</span>
+                    </div>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button onclick="document.getElementById('contributeModal').classList.remove('hidden')"
+                            class="bg-primary text-on-primary px-10 py-5 rounded-xl text-lg font-bold editorial-shadow hover:brightness-110 transition-all">
+                            Contribute Now
+                        </button>
+                        <a class="border-b-2 border-accent text-primary px-6 py-5 text-lg font-bold hover:bg-surface-container-low transition-all"
+                            href="#services">Explore Our Work</a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                    <div class="aspect-[4/5] rounded-[2rem] overflow-hidden editorial-shadow transform rotate-2">
+                        <img alt="candid portrait of a smiling Indian community worker helping an elderly person in a vibrant sunlit rural setting"
+                            class="w-full h-full object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl3x1CzNL5-dTrH3mxaXYH7v7FAmXlKZeHsb206zkhPDbsOeG79hQbKjCza6bsYAG2iOkwcBGlNu9F362ItzHGeJQzwFRqyH6PeMSwrQ1U7KB1k_Jmiqf5Id3pEbuvCLr3SBUO1SqdiezmM91oM3u-NAisSjFU4-P2kQq3z9HwShQiGSpklPwTVW_AAEfHHqFAtlRswFnMjLFro0mkj92sKzQ6q6xjX10yQc-WbtuxpKnPT4ne2VnUD69qA8pt7paOaH6LS0lOX-y2" />
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white p-8 rounded-xl editorial-shadow max-w-[240px] border-b-4 border-accent">
+                        <span class="text-4xl font-headline font-bold text-accent">24/7</span>
+                        <p class="text-sm font-medium text-primary mt-2 leading-snug">Emergency Assistance &amp; Legal
+                            Support Network</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mission Section -->
+    <section class="py-24 bg-white relative overflow-hidden" id="mission">
+        <div class="absolute left-0 top-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="max-w-7xl mx-auto px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <h2 class="font-headline text-accent font-bold tracking-wide uppercase text-sm">Our Mission &amp; Vision</h2>
+                    <h3 class="font-headline text-4xl md:text-5xl font-black text-primary leading-tight">Elevating Human Dignity Through Action</h3>
+                    <p class="text-lg text-on-surface-variant leading-relaxed">
+                        The Forum for Legal, Ambulance, Social &amp; Health Services (FLASH) was born out of a profound realization: vulnerable communities often face overlapping crises without a unified safety net. Our mission is to be the ultimate responder to these interconnected challenges.
+                    </p>
+                    <p class="text-lg text-on-surface-variant leading-relaxed">
+                        We don't just provide band-aid solutions. We ensure that families struck by medical emergencies get immediate transport, those facing injustice receive robust legal defense, and marginalized communities receive the guidance necessary to thrive independently.
+                    </p>
+                    <ul class="space-y-4 pt-4">
+                        <li class="flex items-center gap-3 text-primary font-bold">
+                            <span class="material-symbols-outlined text-accent">check_circle</span>
+                            Immediate Crisis Intervention
+                        </li>
+                        <li class="flex items-center gap-3 text-primary font-bold">
+                            <span class="material-symbols-outlined text-accent">check_circle</span>
+                            Sustainable Socio-Legal Empowerment
+                        </li>
+                        <li class="flex items-center gap-3 text-primary font-bold">
+                            <span class="material-symbols-outlined text-accent">check_circle</span>
+                            Barrier-Free Access to Healthcare
+                        </li>
+                    </ul>
+                </div>
+                <!-- Mission Graphics -->
+                <div class="grid grid-cols-2 gap-4 h-[400px]">
+                    <div class="rounded-2xl overflow-hidden shadow-xl mt-8 relative">
+                        <img class="absolute inset-0 w-full h-full object-cover" src="https://images.unsplash.com/photo-1593113565694-c6aa8b560ab6?auto=format&amp;fit=crop&amp;q=80" alt="Mission Handshake" />
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-xl mb-8 relative">
+                        <img class="absolute inset-0 w-full h-full object-cover" src="https://images.unsplash.com/photo-1608688463964-b02446f25baf?auto=format&amp;fit=crop&amp;q=80" alt="Providing Care" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Registration Section -->
+    <section class="py-24 bg-surface" id="register">
+        <div class="max-w-4xl mx-auto px-8">
+            <div class="bg-white p-10 md:p-14 rounded-3xl editorial-shadow">
+                <h3 class="font-headline text-3xl font-bold text-primary mb-8 text-center">Join Our Volunteer Network
+                </h3>
+                <form class="space-y-6">
+                    <div>
+                        <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Full Name
+                            *</label>
+                        <input required
+                            class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                            placeholder="John Doe" type="text" />
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Phone
+                                Number *</label>
+                            <input required
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                placeholder="+91 00000 00000" type="tel" />
+                        </div>
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Email
+                                Address</label>
+                            <input
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                placeholder="john@example.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Blood
+                                Group</label>
+                            <select
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors text-on-surface">
+                                <option value="" disabled selected>Select Blood Group</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label
+                                class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Address</label>
+                            <input
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                placeholder="City, State" type="text" />
+                        </div>
+                    </div>
+                    <div class="pt-8">
+                        <button
+                            class="w-full bg-primary text-on-primary py-5 rounded-xl text-xl font-bold hover:brightness-110 transition-all shadow-lg shadow-primary/20"
+                            type="button" onclick="alert('Registration Successful!')">Register Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="py-24 bg-surface-container-low" id="services">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary mb-6">Our Holistic Service
+                        Ecosystem</h2>
+                    <p class="text-lg text-on-surface-variant">We provide a multi-dimensional support system designed to
+                        uplift individuals in moments of acute vulnerability and long-term need.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white p-8 rounded-xl hover:translate-y-[-8px] transition-transform duration-300 group border-b-4 border-transparent hover:border-accent">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-white text-3xl">ambulance</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Ambulance Support</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">Rapid response emergency medical
+                        transport services to ensure timely healthcare access during critical hours.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white p-8 rounded-xl hover:translate-y-[-8px] transition-transform duration-300 group border-b-4 border-transparent hover:border-accent">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent transition-colors">
+                        <span
+                            class="material-symbols-outlined text-accent group-hover:text-on-accent text-3xl">gavel</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Legal Assistance</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">Pro-bono legal guidance and
+                        representation for the marginalized, ensuring justice is accessible to all.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-white p-8 rounded-xl hover:translate-y-[-8px] transition-transform duration-300 group border-b-4 border-transparent hover:border-accent">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-white text-3xl">medical_services</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Health Guidance</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">Preventative care counseling and
+                        navigation assistance for complex government healthcare schemes.</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="bg-white p-8 rounded-xl hover:translate-y-[-8px] transition-transform duration-300 group border-b-4 border-transparent hover:border-accent">
+                    <div
+                        class="w-16 h-16 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent transition-colors">
+                        <span
+                            class="material-symbols-outlined text-accent group-hover:text-on-accent text-3xl">diversity_3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Social Welfare</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">Community-driven initiatives focused on
+                        sustainable development and dignity-based social interventions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Impact Tracker Section -->
+    <section class="py-24 soul-gradient text-on-primary overflow-hidden relative">
+        <div class="absolute right-0 top-0 w-1/2 h-full opacity-10 pointer-events-none">
+            <svg class="w-full h-full" viewbox="0 0 500 500">
+                <circle cx="450" cy="50" fill="white" r="200"></circle>
+                <circle cx="500" cy="150" fill="transparent" r="150" stroke="white" stroke-width="2"></circle>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-8 relative z-10">
+            <div class="text-center mb-20">
+                <h2 class="font-headline text-5xl font-bold mb-6">Why Your Contribution Matters</h2>
+                <p class="text-xl text-blue-200 max-w-3xl mx-auto">Every single rupee counts. Collective contributions
+                    create lasting social impact and ripple effects of change across generations.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+                <div class="space-y-4">
+                    <div class="text-6xl font-black font-headline text-accent">1,200+</div>
+                    <div class="text-lg font-bold tracking-widest uppercase text-white/80">Lives Helped</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-6xl font-black font-headline text-accent">450+</div>
+                    <div class="text-lg font-bold tracking-widest uppercase text-white/80">Ambulance Trips</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-6xl font-black font-headline text-accent">85+</div>
+                    <div class="text-lg font-bold tracking-widest uppercase text-white/80">Legal Wins</div>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-6xl font-black font-headline text-accent">300+</div>
+                    <div class="text-lg font-bold tracking-widest uppercase text-white/80">Families Supported</div>
+                </div>
+            </div>
+            <div class="mt-20 p-10 bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 text-center">
+                <p class="text-2xl font-light italic text-white">"We don't just provide services; we restore hope for
+                    the most vulnerable members of our society."</p>
+            </div>
+        </div>
+    </section>
+    <!-- Legacy / Gallery Section -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="mb-16">
+                <h2 class="font-headline text-4xl font-bold text-primary">A Legacy of Service</h2>
+                <div class="w-24 h-1 bg-accent mt-4"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-1 gap-4 md:h-[600px]">
+                <div class="md:col-span-8 rounded-2xl overflow-hidden group relative h-[300px] md:h-full">
+                    <img alt="wide shot of a community health camp organized by FLASH in a semi-urban setting with doctors interacting with patients"
+                        class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        src="amb.png" />
+                </div>
+                <div class="md:col-span-4 grid grid-rows-2 gap-4 relative h-[400px] md:h-full">
+                    <div class="rounded-2xl overflow-hidden group relative">
+                        <img alt="close-up of FLASH volunteers distributing food and essential supplies to displaced families during a relief drive"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            src="ambu.png" />
+                    </div>
+                    <div class="rounded-2xl overflow-hidden group relative">
+                        <img alt="a professional group photo of the FLASH legal team standing in front of a courthouse in professional attire"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            src="image.png" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stories Section -->
+    <section class="py-24 bg-primary text-on-primary" id="impact">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div>
+                    <h2 class="font-headline text-accent font-bold tracking-wide uppercase text-sm mb-4">Impact Stories</h2>
+                    <h3 class="font-headline text-4xl md:text-5xl font-bold leading-tight">Lives Transformed</h3>
+                </div>
+                <a href="#contribute" class="hidden md:inline-flex items-center gap-2 text-accent font-bold hover:text-white transition-colors">
+                    Empower More Lives <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Story 1 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 hover:bg-white/15 transition-all">
+                    <span class="material-symbols-outlined text-4xl text-accent mb-6 opacity-80">format_quote</span>
+                    <p class="text-white/90 text-lg leading-relaxed mb-8 italic">"When the local hospital refused emergency admission without an advance deposit, the FLASH legal team arrived in their ambulance within 20 minutes and mandated the hospital to comply with the right-to-life laws. They saved my father."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold text-xl">R</div>
+                        <div>
+                            <h4 class="font-bold text-white">Ramesh T.</h4>
+                            <p class="text-xs text-white/60">Hyderabad, Telangana</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Story 2 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 hover:bg-white/15 transition-all">
+                    <span class="material-symbols-outlined text-4xl text-accent mb-6 opacity-80">format_quote</span>
+                    <p class="text-white/90 text-lg leading-relaxed mb-8 italic">"After losing our home in the floods, FLASH NGO didn't just give us food. They stayed with us for months, navigated the bureaucratic paperwork, and helped us secure the government relief funds we were entitled to."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold text-xl">L</div>
+                        <div>
+                            <h4 class="font-bold text-white">Lakshmi M.</h4>
+                            <p class="text-xs text-white/60">Vijayawada, AP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story 3 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 hover:bg-white/15 transition-all">
+                    <span class="material-symbols-outlined text-4xl text-accent mb-6 opacity-80">format_quote</span>
+                    <p class="text-white/90 text-lg leading-relaxed mb-8 italic">"Their focus on dignity makes them different. Access to their free health camps revealed a chronic condition early. Their continuous guidance through the system gave me a second chance at a healthy life."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold text-xl">S</div>
+                        <div>
+                            <h4 class="font-bold text-white">Syed A.</h4>
+                            <p class="text-xs text-white/60">Secunderabad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#contribute" class="md:hidden mt-12 w-full inline-flex items-center justify-center gap-2 text-accent font-bold bg-white/10 py-4 rounded-xl border border-white/20 hover:bg-white/20 transition-colors">
+                Empower More Lives
+            </a>
+        </div>
+    </section>
+
+    <!-- Contribution Form Section -->
+    <section class="py-24 bg-surface-container" id="contribute">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Transparency Column -->
+                <div class="space-y-12" id="transparency">
+                    <div>
+                        <h2 class="font-headline text-5xl font-bold text-primary mb-8">Radical Transparency</h2>
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center editorial-shadow">
+                                    <span class="material-symbols-outlined text-accent">verified_user</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-primary">100% Usage Audit</h4>
+                                    <p class="text-on-surface-variant">Every rupee is accounted for. We provide
+                                        quarterly financial reports publicly accessible to all donors.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center editorial-shadow">
+                                    <span class="material-symbols-outlined text-accent">receipt_long</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-primary">Instant Digital Receipts</h4>
+                                    <p class="text-on-surface-variant">Automated tax-deductible receipts sent to your
+                                        registered email immediately upon payment confirmation.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <div
+                                    class="shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center editorial-shadow">
+                                    <span class="material-symbols-outlined text-accent">track_changes</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-primary">Impact Tracking</h4>
+                                    <p class="text-on-surface-variant">Opt-in for monthly updates on the specific
+                                        projects and lives your contribution has directly impacted.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 bg-surface-container-high rounded-2xl border-l-8 border-accent">
+                        <p class="text-primary font-bold text-lg mb-2">Secure Payment Gateway</p>
+                        <p class="text-on-surface-variant text-sm mb-4">Your transactions are encrypted and secured.
+                            FLASH NGO is a registered non-profit organization.</p>
+                        <div class="flex items-center gap-3 grayscale opacity-70">
+                            <img alt="Razorpay" class="h-6"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmpz5fpFbie18T7W64vukkL-zkPQTWDoGQAgZtIZsBJqkz-05KouG5Ihvbkd5cItsLeoGhGBgSP8iyuOnhfwTCADQuoXZ1ZH5PptaqLrqMwl7p3lXtOkCVcqsTsb5Lr4Ds9nGpAgKyKYNt9O3fdPEtT27GtCSFAm4XR1yQdinp1y7nqoeMoVkfFhfob6dWjKde18lDOAVp6FQ7Q4XWxKX4J8GoALna3g465VZRAG7SErgTCPwfL9fRWbXIFUidLIJBMicib5I5efbF" />
+                            <span class="text-xs font-bold uppercase tracking-widest text-outline">PCI-DSS
+                                Compliant</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Form Column -->
+                <div class="bg-white p-10 md:p-14 rounded-3xl editorial-shadow">
+                    <h3 class="font-headline text-3xl font-bold text-primary mb-8">Empower Change Today</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Full
+                                Name</label>
+                            <input
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                placeholder="John Doe" type="text" />
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Phone
+                                    Number</label>
+                                <div class="flex">
+                                    <select
+                                        class="w-24 border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors text-on-surface">
+                                        <option value="+91">IN +91</option>
+                                        <option value="+1">US +1</option>
+                                        <option value="+44">UK +44</option>
+                                        <option value="+61">AU +61</option>
+                                        <option value="+971">AE +971</option>
+                                    </select>
+                                    <input
+                                        class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                        placeholder="00000 00000" type="tel" />
+                                </div>
+                            </div>
+                            <div>
+                                <label
+                                    class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Contribution
+                                    Amount (INR)</label>
+                                <input
+                                    class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high font-bold text-primary"
+                                    placeholder="₹ 5,000" type="number" />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Address
+                                (Optional)</label>
+                            <textarea
+                                class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors placeholder:text-surface-container-high"
+                                placeholder="Your residential address" rows="2"></textarea>
+                        </div>
+                        <div class="pt-8">
+                            <button
+                                class="w-full bg-accent text-on-accent py-5 rounded-xl text-xl font-bold shadow-lg shadow-accent/20 hover:brightness-110 transition-all flex items-center justify-center gap-3"
+                                type="button">
+                                <span>Contribute Securely</span>
+                                <span class="material-symbols-outlined">payments</span>
+                            </button>
+                            <p class="text-center text-[10px] text-outline mt-4 uppercase tracking-[0.2em]">API Key:
+                                rzp_test_FBmdoaMX9GPtkQ</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSR Contributions Section -->
+    <section class="py-24 bg-white" id="csr">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="bg-surface-container-low rounded-3xl p-10 md:p-16 relative overflow-hidden">
+                <div class="absolute -right-20 -top-20 w-64 h-64 bg-accent/20 rounded-full blur-3xl"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 relative z-10 items-center">
+                    <div>
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase mb-6">Corporate Partner</span>
+                        <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary mb-6">CSR Partnerships</h2>
+                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                            Join hands with FLASH NGO to fulfill your Corporate Social Responsibility (CSR). We offer transparent, high-impact projects in healthcare, legal aid, and social welfare that align closely with UN Sustainable Development Goals (SDGs).
+                        </p>
+                        <div class="flex flex-col gap-4 mb-8">
+                            <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-outline-variant/30">
+                                <span class="material-symbols-outlined text-green-600 text-3xl">task_alt</span>
+                                <div>
+                                    <h4 class="font-bold text-primary">80G &amp; 12A Certified</h4>
+                                    <p class="text-sm text-on-surface-variant">Eligible for corporate tax exemptions.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-outline-variant/30">
+                                <span class="material-symbols-outlined text-blue-600 text-3xl">monitoring</span>
+                                <div>
+                                    <h4 class="font-bold text-primary">Detailed Impact Reporting</h4>
+                                    <p class="text-sm text-on-surface-variant">Quarterly audits and measurable ROI metrics.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold hover:brightness-110 transition-all inline-flex items-center gap-2">
+                            Request CSR Proposal <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                    <div class="relative h-[400px] rounded-2xl overflow-hidden shadow-2xl">
+                        <img class="absolute inset-0 w-full h-full object-cover" src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&amp;fit=crop&amp;q=80" alt="Corporate Partnership" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="py-24 bg-surface" id="contact">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-accent font-bold tracking-wide uppercase text-sm mb-4">Get In Touch</h2>
+                <h3 class="font-headline text-4xl md:text-5xl font-black text-primary leading-tight">Contact FLASH NGO</h3>
+                <p class="text-lg text-on-surface-variant max-w-2xl mx-auto mt-4">Whether you need assistance, want to volunteer, or partner with us, our team is ready to respond.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-1 space-y-8">
+                    <div class="bg-white p-8 rounded-2xl editorial-shadow">
+                        <span class="material-symbols-outlined text-accent text-4xl mb-4">location_on</span>
+                        <h4 class="font-bold text-primary text-xl mb-2">Our Office</h4>
+                        <p class="text-on-surface-variant text-sm">123, NGO Complex, Jubilee Hills,<br/>Hyderabad, Telangana - 500033</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl editorial-shadow">
+                        <span class="material-symbols-outlined text-accent text-4xl mb-4">call</span>
+                        <h4 class="font-bold text-primary text-xl mb-2">Emergency Hub</h4>
+                        <p class="text-on-surface-variant text-sm">+91 00000 00000 (24/7 Helpline)<br/>+91 99999 99999 (General)</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl editorial-shadow">
+                        <span class="material-symbols-outlined text-accent text-4xl mb-4">mail</span>
+                        <h4 class="font-bold text-primary text-xl mb-2">Email Inbox</h4>
+                        <p class="text-on-surface-variant text-sm">support@flashngo.org<br/>csr@flashngo.org</p>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 bg-white p-10 md:p-14 rounded-3xl editorial-shadow">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Full Name</label>
+                                <input required class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors" placeholder="Jane Doe" type="text" />
+                            </div>
+                            <div>
+                                <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Email Address</label>
+                                <input required class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors" placeholder="jane@example.com" type="email" />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Subject</label>
+                            <select class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors text-on-surface">
+                                <option value="Assistance">I need Assistance</option>
+                                <option value="Volunteer">I want to Volunteer</option>
+                                <option value="CSR">CSR Opportunities</option>
+                                <option value="Other">Other Enquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-bold uppercase tracking-widest text-outline mb-2 block">Message</label>
+                            <textarea required class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-4 focus:border-accent focus:ring-0 transition-colors" placeholder="Please type your message here..." rows="4"></textarea>
+                        </div>
+                        <div class="pt-6">
+                            <button class="w-full md:w-auto bg-accent text-on-accent px-10 py-4 rounded-xl font-bold hover:brightness-110 transition-all shadow-lg shadow-accent/20" type="button" onclick="alert('Message Sent Successfully!')">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white w-full pt-16 pb-8 border-t border-white/10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-7xl mx-auto">
+            <div class="space-y-6">
+                <div class="text-2xl font-bold text-accent font-headline">FLASH</div>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Forum for Legal, Ambulance, Social &amp; Health Services. A dedicated NGO committed to restoring
+                    human dignity and providing essential life-saving services.
+                </p>
+                <div class="flex gap-4">
+                    <span
+                        class="material-symbols-outlined text-accent cursor-pointer hover:opacity-70">social_leaderboard</span>
+                    <span
+                        class="material-symbols-outlined text-accent cursor-pointer hover:opacity-70">share_reviews</span>
+                    <span class="material-symbols-outlined text-accent cursor-pointer hover:opacity-70">mail</span>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Organization</h5>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="#mission">Our Mission</a>
+                    </li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="financial-reports.html">Financial Reports</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="contributors.html">Contributors Registry</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="#csr">CSR Contributions</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="#register">Volunteer
+                            Portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Legal &amp; Trust</h5>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="privacy.html">Privacy
+                            Policy</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="terms.html">Terms of
+                            Service</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="donation-policy.html">Donation
+                            Policy</a></li>
+                    <li><a class="text-slate-400 text-sm hover:text-accent transition-colors" href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-xl border border-white/10">
+                <h5 class="font-bold text-accent mb-4">Stay Updated</h5>
+                <p class="text-xs text-slate-400 mb-4">Receive monthly impact stories and NGO news.</p>
+                <div class="flex">
+                    <input class="w-full bg-slate-700 border-0 text-sm rounded-l-lg focus:ring-accent text-white"
+                        placeholder="Email" type="email" />
+                    <button class="bg-accent text-on-accent px-4 rounded-r-lg"><span
+                            class="material-symbols-outlined">send</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/10 text-center flex flex-col items-center justify-center gap-2">
+            <p class="text-slate-500 text-xs font-body">© 2024 FLASH NGO. All Rights Reserved. Dedicated to Human Dignity.</p>
+            <p class="text-slate-500 text-xs font-body">Designed and developed by <a href="https://vijethasoftwares.vercel.app" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline decoration-accent/50 underline-offset-2">Vijethasoftwares Pvt.Ltd.</a></p>
+        </div>
+    </footer>
+    <!-- Floating Help Button -->
+    <button
+        class="fixed bottom-8 right-8 bg-accent text-on-accent w-16 h-16 rounded-full flex items-center justify-center editorial-shadow hover:scale-110 transition-transform z-40">
+        <span class="material-symbols-outlined text-3xl" data-weight="fill">emergency</span>
+    </button>
+
+    <!-- Contribute Modal -->
+    <div id="contributeModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm"
+            onclick="document.getElementById('contributeModal').classList.add('hidden')"></div>
+
+        <!-- Modal Content -->
+        <div
+            class="relative bg-white w-full max-w-lg rounded-3xl p-8 md:p-10 shadow-2xl mx-4 max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="document.getElementById('contributeModal').classList.add('hidden')"
+                class="absolute top-6 right-6 text-outline hover:text-primary transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <h3 class="font-headline text-3xl font-bold text-primary mb-6">Contribute Now</h3>
+            <form id="modalContributeForm" class="space-y-5">
+                <div>
+                    <label class="text-xs font-bold uppercase tracking-widest text-outline mb-1 block">Full Name</label>
+                    <input id="razorpayName" required
+                        class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-3 focus:border-accent focus:ring-0 transition-colors"
+                        placeholder="John Doe" type="text" />
+                </div>
+                <div>
+                    <label class="text-xs font-bold uppercase tracking-widest text-outline mb-1 block">Phone
+                        Number</label>
+                    <div class="flex">
+                        <select id="razorpayCountryCode"
+                            class="w-24 border-0 border-b-2 border-outline-variant bg-transparent py-3 focus:border-accent focus:ring-0 transition-colors text-on-surface">
+                            <option value="+91">IN +91</option>
+                            <option value="+1">US +1</option>
+                            <option value="+44">UK +44</option>
+                            <option value="+61">AU +61</option>
+                            <option value="+971">AE +971</option>
+                        </select>
+                        <input id="razorpayPhone" required
+                            class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-3 focus:border-accent focus:ring-0 transition-colors"
+                            placeholder="00000 00000" type="tel" />
+                    </div>
+                </div>
+                <div>
+                    <label class="text-xs font-bold uppercase tracking-widest text-outline mb-1 block">Address
+                        (Optional)</label>
+                    <textarea id="razorpayAddress"
+                        class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-3 focus:border-accent focus:ring-0 transition-colors"
+                        placeholder="Your residential address" rows="2"></textarea>
+                </div>
+                <div>
+                    <label class="text-xs font-bold uppercase tracking-widest text-outline mb-1 block">Contribution
+                        Amount (INR)</label>
+                    <input id="razorpayAmount" required
+                        class="w-full border-0 border-b-2 border-outline-variant bg-transparent py-3 focus:border-accent focus:ring-0 transition-colors font-bold text-primary text-xl"
+                        placeholder="5000" type="number" min="1" />
+                </div>
+                <div class="pt-4">
+                    <button type="submit"
+                        class="w-full bg-accent text-on-accent py-4 rounded-xl text-lg font-bold shadow-lg shadow-accent/20 hover:brightness-110 transition-all flex items-center justify-center gap-3">
+                        <span>Proceed to Pay</span>
+                        <span class="material-symbols-outlined text-xl">arrow_forward</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Razorpay Integration Script -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script>
+        document.getElementById('modalContributeForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var name = document.getElementById('razorpayName').value;
+            var countryCode = document.getElementById('razorpayCountryCode').value;
+            var phone = document.getElementById('razorpayPhone').value;
+            var fullPhone = countryCode + phone;
+            var amount = document.getElementById('razorpayAmount').value;
+            var address = document.getElementById('razorpayAddress').value;
+
+            if (!name || !phone || !amount) {
+                alert("Please fill all required details");
+                return;
+            }
+
+            var options = {
+                "key": "rzp_test_FBmdoaMX9GPtkQ", // Enter the Key ID generated from the Dashboard
+                "amount": amount * 100, // Amount is in currency subunits. Default currency is INR. Hence, 50000 refers to 50000 paise
+                "currency": "INR",
+                "name": "FLASH NGO",
+                "description": "Donation for a Cause",
+                "handler": function (response) {
+                    alert("Payment successful! Payment ID: " + response.razorpay_payment_id);
+                    document.getElementById('contributeModal').classList.add('hidden');
+                    document.getElementById('modalContributeForm').reset();
+                },
+                "prefill": {
+                    "name": name,
+                    "contact": fullPhone
+                },
+                "notes": {
+                    "address": address
+                },
+                "theme": {
+                    "color": "#1a237e"
+                }
+            };
+            var rzp1 = new Razorpay(options);
+            rzp1.on('payment.failed', function (response) {
+                alert("Payment Failed. Reason: " + response.error.description);
+            });
+            rzp1.open();
+        });
+    </script>
+</body>
+
+</html>
